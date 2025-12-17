@@ -1,0 +1,19 @@
+{
+  "model":{
+    "type":"select",
+  "property":"custom_model_data",
+    "fallback":{
+      "type":"model",
+      "model":"item/tripwire_hook"
+    },
+    "cases":[
+      {
+        "when":"key_1",
+        "model":{
+          "type":"model",
+          "model":"item/key_1"
+        }
+      }
+    ]
+  }
+}
